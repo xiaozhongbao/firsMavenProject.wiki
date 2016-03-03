@@ -10,6 +10,7 @@ git push origin master
 6.建立自己的功能分支在本地
 git checkout -b xzhb-feature-hello;
 git pull origin master;
+git add . ;把所有变化的文件添加进git
 git commit -m '';
 git push -u origin xzhb-feature-hello;在远端建立新分支并追踪本地的同名分支；
 
