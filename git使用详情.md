@@ -13,4 +13,11 @@ git pull origin master;
 git add . ;把所有变化的文件添加进git
 git commit -m '';
 git push -u origin xzhb-feature-hello;在远端建立新分支并追踪本地的同名分支；
+另一种方法把本地仓库推送到远程仓库
+1.在本地执行git init；
+2.git add -a;
+3.git commit -m "information"
+4.重要的一步，添加远程仓库地址 git remote add master git@github.com:xiaozhongbao/firsMavenProject.git
+5.执行推送 git push -u master yourbranch;
+
 
